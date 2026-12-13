@@ -1,50 +1,15 @@
-
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-.Python
-
-# Virtual Environment
+# Python virtual environments
+myenv/
 venv/
 .venv/
-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
 
 # Environment variables
 .env
-.env.*
-!.env.example
-
-# Python tools
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Node.js
-node_modules/
-dist/
-build/
-
-# Vite
-*.local
-
-# Logs
-*.log
-npm-debug.log*
-
-# IDE
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Coverage
-htmlcov/
-.coverage
-
-# Database
-*.db
-*.sqlite3
